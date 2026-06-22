@@ -1,0 +1,35 @@
+{
+  "name": "dodo-promo-bot",
+  "version": "1.0.0",
+  "description": "Telegram-бот для промо-акции Додо Пицца",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@grammyjs/conversations": "^2",
+    "dotenv": "^16",
+    "drizzle-orm": "^0.40",
+    "grammy": "^1",
+    "node-cron": "^4.2.1",
+    "pg": "^8",
+    "pino": "^9",
+    "pino-pretty": "^13",
+    "zod": "^3"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/node-cron": "^3.0.11",
+    "@types/pg": "^8",
+    "drizzle-kit": "^0.30",
+    "tsx": "^4",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
